@@ -1,65 +1,65 @@
 {
   "product": "botanswer",
   "measured_at": "2026-12-05",
-  "commit": "9ca273be",
+  "commit": "a0145db7",
   "commit_date": "2026-12-05",
   "first_commit": "2026-07-01",
-  "commits_total": 2901,
-  "commits_last_30_days": 1101,
+  "commits_total": 2948,
+  "commits_last_30_days": 1133,
   "lines": {
-    "application": 485819,
-    "tests": 598436,
-    "migrations": 42024,
-    "infra": 46613,
-    "code_total": 1172892,
-    "docs": 122051
+    "application": 490343,
+    "tests": 604927,
+    "migrations": 42527,
+    "infra": 46960,
+    "code_total": 1184757,
+    "docs": 122808
   },
   "files": {
-    "application": 2292,
-    "tests": 2137,
-    "test_files": 1975,
-    "migrations": 306,
-    "infra": 341,
+    "application": 2309,
+    "tests": 2154,
+    "test_files": 1991,
+    "migrations": 308,
+    "infra": 343,
     "docs": 724,
-    "tracked": 7373
+    "tracked": 7411
   },
   "tests": {
-    "declared_cases": 12398,
-    "js_cases": 12398,
-    "js_parameterized_tables": 996,
+    "declared_cases": 12524,
+    "js_cases": 12524,
+    "js_parameterized_tables": 997,
     "python_cases": 0,
     "python_parametrize_decorators": 0
   },
   "excluded": {
-    "data_lines": 2056978,
+    "data_lines": 2057055,
     "binary_files": 1458,
     "lockfile_files": 3,
     "generated_files": 29
   },
   "i18n": {
     "catalogs": 5,
-    "keys_max": 5723,
-    "keys_min": 5609,
+    "keys_max": 5722,
+    "keys_min": 5608,
     "files": [
       {
         "file": "dashboard/web/src/i18n/messages.ts",
-        "keys": 5723
+        "keys": 5722
       },
       {
         "file": "dashboard/web/src/i18n/ja.ts",
-        "keys": 5609
+        "keys": 5608
       },
       {
         "file": "dashboard/web/src/i18n/th.ts",
-        "keys": 5609
+        "keys": 5608
       },
       {
         "file": "dashboard/web/src/i18n/zh-Hans.ts",
-        "keys": 5609
+        "keys": 5608
       },
       {
         "file": "dashboard/web/src/i18n/zh-TW.ts",
-        "keys": 5609
+        "keys": 5608
       }
     ]
   }
