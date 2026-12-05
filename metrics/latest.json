@@ -1,65 +1,65 @@
 {
   "product": "botanswer",
-  "measured_at": "2026-11-05",
-  "commit": "da83f709",
-  "commit_date": "2026-11-05",
+  "measured_at": "2026-12-05",
+  "commit": "9ca273be",
+  "commit_date": "2026-12-05",
   "first_commit": "2026-07-01",
-  "commits_total": 1803,
-  "commits_last_30_days": 613,
+  "commits_total": 2901,
+  "commits_last_30_days": 1101,
   "lines": {
-    "application": 394508,
-    "tests": 490985,
-    "migrations": 34632,
-    "infra": 38592,
-    "code_total": 958717,
-    "docs": 108805
+    "application": 485819,
+    "tests": 598436,
+    "migrations": 42024,
+    "infra": 46613,
+    "code_total": 1172892,
+    "docs": 122051
   },
   "files": {
-    "application": 1901,
-    "tests": 1547,
-    "test_files": 1450,
-    "migrations": 245,
-    "infra": 278,
-    "docs": 708,
-    "tracked": 6097
+    "application": 2292,
+    "tests": 2137,
+    "test_files": 1975,
+    "migrations": 306,
+    "infra": 341,
+    "docs": 724,
+    "tracked": 7373
   },
   "tests": {
-    "declared_cases": 9102,
-    "js_cases": 9102,
-    "js_parameterized_tables": 808,
+    "declared_cases": 12398,
+    "js_cases": 12398,
+    "js_parameterized_tables": 996,
     "python_cases": 0,
     "python_parametrize_decorators": 0
   },
   "excluded": {
-    "data_lines": 2057883,
-    "binary_files": 1320,
+    "data_lines": 2056978,
+    "binary_files": 1458,
     "lockfile_files": 3,
     "generated_files": 29
   },
   "i18n": {
     "catalogs": 5,
-    "keys_max": 5601,
-    "keys_min": 5487,
+    "keys_max": 5723,
+    "keys_min": 5609,
     "files": [
       {
         "file": "dashboard/web/src/i18n/messages.ts",
-        "keys": 5601
+        "keys": 5723
       },
       {
         "file": "dashboard/web/src/i18n/ja.ts",
-        "keys": 5487
+        "keys": 5609
       },
       {
         "file": "dashboard/web/src/i18n/th.ts",
-        "keys": 5487
+        "keys": 5609
       },
       {
         "file": "dashboard/web/src/i18n/zh-Hans.ts",
-        "keys": 5487
+        "keys": 5609
       },
       {
         "file": "dashboard/web/src/i18n/zh-TW.ts",
-        "keys": 5487
+        "keys": 5609
       }
     ]
   }
