@@ -23,9 +23,9 @@ staff handoff, inside the LINE account the business already runs.
 <!-- metrics:start -->
 | Application source | Automated tests | Test cases | Migrations | Locales |
 |---:|---:|---:|---:|---:|
-| **535,066** lines | **651,889** lines in 2,180 files | **13,993** declared | **346** forward-only D1 SQL | **5** catalogs, 5,741 keys |
+| **568,849** lines | **691,627** lines in 2,322 files | **15,592** declared | **356** forward-only D1 SQL | **5** catalogs, 5,773 keys |
 
-<sub>Measured from the private product repository at commit `f4b18704` (2026-12-16); refreshed 2026-12-16. 1,281,778 lines of code in total across application, tests, migrations, and infrastructure; 3,489 commits since 2026-07-01, 1,327 in the last 30 days. Test cases: Vitest, 1,060 parameterized tables expand at run time. Counting rules and the workflow that keeps this current: <a href="metrics/README.md">metrics/README.md</a>.</sub>
+<sub>Measured from the private product repository at commit `f1a94daa4` (2026-12-25); refreshed 2026-12-25. 1,357,954 lines of code in total across application, tests, migrations, and infrastructure; 4,185 commits since 2026-07-01, 1,506 in the last 30 days. Test cases: Vitest, 1,308 parameterized tables expand at run time. Counting rules and the workflow that keeps this current: <a href="metrics/README.md">metrics/README.md</a>.</sub>
 <!-- metrics:end -->
 
 [![test cases](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Frjk6831%2Fbotanswer-architecture%2Fmain%2Fmetrics%2Fbadges%2Ftests.json)](metrics/README.md)
